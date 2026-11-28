@@ -6,6 +6,8 @@ Built with **React, TypeScript, TanStack Router, TanStack Query and Tailwind CSS
 
 The data is from a real automated review of [aurora-grove-festival#2](https://github.com/ishaqashraf/aurora-grove-festival/pull/2), rearranged. The findings and cited lines are real; the layout, severity scale and triage flow are the redesign. This is a personal concept project and is not affiliated with any product.
 
+**Read the full critique with before/after screenshots: [CRITIQUE.md](CRITIQUE.md)**
+
 ## What changed, and why
 
 | Problem in a typical findings page | What this does instead |
